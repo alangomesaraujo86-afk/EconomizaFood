@@ -1,0 +1,7 @@
+{
+  "name": " EconomizaFood",
+  "description": "Encontre as refeições mais baratas perto de você usando geolocalização.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
